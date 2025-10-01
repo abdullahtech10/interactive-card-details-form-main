@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --linear-gradient-active-input-border: linear-gradient(
+    to right,
+    hsl(249, 99%, 64%),
+    hsl(278, 94%, 30%)
+  );
+    --Red-400-input-errors: hsl(0, 100%, 66%);
+    --White: hsl(0, 100%, 100%);
+    --Gray-200: hsl(270, 3%, 87%);
+    --Gray-400: hsl(212, 12%, 71%);
+    --Purple-950: hsl(278, 68%, 11%);
+}
+
+body{
+     font-family: "Space Grotesk", sans-serif;
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.left{
+    background: var(--Purple-950);
+    /* background: var(--linear-gradient-active-input-border); */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    height: 100vh;
+    padding-left: 3rem;
+    padding-top: 5rem;
+}
+
+.right{
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* margin: 0 auto; */
+}
+
+label{
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--Purple-950);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+form{
+    width: 300px;
+    margin: 0 auto;
+}
+
+input{
+    border: 1px solid var(--Gray-400);
+    cursor: pointer;
+    background: transparent;
+    font-weight: 500;
+}
+
+.success{
+    border: 2px solid var(--Purple-950);
+}
+
+.error-message{
+    color: var(--Red-400-input-errors);
+    font-size: 14px;
+}
+
+.error{
+   border: 2px solid var(--Red-400-input-errors); 
+}
+
+input::placeholder{
+    color: var(--Gray-400);
+    padding-left: 5px;
+    font-weight: 500;
+}
+
+#cardholder, #card-number{
+    width: 100%;
+    padding: 4px;
+    border-radius: 5px;   
+}
+
+.card-holder-con, .card-number-con{
+    margin-bottom: 10px;
+}
+
+.expiry-con{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+#month, #year{
+    width: 40%;
+    border-radius: 5px;
+    padding: 4px;
+    text-align: center;
+    display: inline;
+}
+
+#cvc{
+    padding: 4px;
+    border-radius: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background: var(--Purple-950);
+    color: white;
+    cursor: pointer;
+}
+
+#year::placeholder{
+    text-align: center;
+}
+
+#month::placeholder{
+    text-align: center;
+}
+
+.front-card-con, .back-card-con{
+    position: relative;
+    width: 350px;
+    height: 260px;
+    
+}
+
+.front-card-con{
+    left: 20px;
+}
+
+.back-card-con{
+    left: 65px;
+    top: -30px;
+}
+
+.front-card, .back-card{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.logo{
+    position: absolute;
+    top: 15px;
+    left: 20px;
+}
+
+.card-num-display{
+    position: absolute;
+    top: 120px;
+    left: 20px;
+    font-size: 20px;
+    color: white;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.card-name-display{
+    position: absolute;
+    bottom: 80px;
+    left: 20px;
+    color: var(--White);
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.card-expiry-display{
+    position: absolute;
+    right: 20px;
+    bottom: 80px;
+    color: white;
+    font-size: 1rem;
+
+}
+
+.card-cvc-display{
+    position: absolute;
+    top: 85px;
+    right: 45px;
+    color: white;
+    font-size: 1rem;
+    letter-spacing: 3px;
+}
+
+.thankyou-con{
+    text-align: center;
+    display: none;
+}
+
+.thankyou-con img, .thankyou-con h3{
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.thankyou-con  p{
+    margin-bottom: 1rem;
+}
+
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 700px) and (max-width:800px) {
+    .container{
+        gap: 3rem;
+    }
+
+
+    .right, .left{
+        width: 50%;
+    }
+
+    
+ }
+
+
+@media (max-width:765px) {
+    .container{
+        flex-direction: column;
+        
+    }
+
+    .left{
+        padding-top: 2rem;
+        padding: 1rem;
+        width: 100%;
+        height: 40vh;
+        flex-direction: column-reverse;
+    }
+
+    .right{
+        width: 100%;
+        /* background: red; */
+        padding: 1rem;
+        margin-top: 7rem;
+    }
+
+    form{
+        width: 100%;
+    }
+    
+    .front-card-con, .back-card-con{
+        width: 320px;
+        height: 320px;
+    }
+
+    .front-card-con{
+        left: 0;
+        top: 20px;
+        z-index: 99;
+    }
+
+    .back-card-con{
+        top: 30px;
+        left: 40px;
+    }
+
+    .card-num-display{
+        top: 100px;
+    }
+
+    .card-name-display{
+        bottom: -40px;
+    }
+
+    .card-expiry-display{
+        bottom: -40px;
+    }
+
+    .card-cvc-display{
+        top: 80px;
+    }
+}

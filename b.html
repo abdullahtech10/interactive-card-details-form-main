@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+  position: relative;
+  width: 447px;   /* match PNG width */
+  height: 245px;  /* match PNG height */
+}
+
+.card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* Example positions (adjust to fit your PNG design) */
+.card-number {
+  position: absolute;
+  top: 140px;
+  left: 40px;
+  font-size: 24px;
+  color: white;
+  letter-spacing: 3px;
+}
+
+.card-name {
+  position: absolute;
+  bottom: 20px;
+  left: 40px;
+  font-size: 16px;
+  color: white;
+  text-transform: uppercase;
+}
+
+.card-expiry {
+  position: absolute;
+  bottom: 20px;
+  right: 40px;
+  font-size: 16px;
+  color: white;
+}
+
+.card-cvc {
+  position: absolute;
+  top: 110px;
+  right: 50px;
+  font-size: 16px;
+  color: white;
+}
+
+    </style>
+</head>
+<body>
+    <div class="card">
+  <img src="images/bg-card-front.png" alt="card front" class="card-front">
+  <img src="images/bg-card-back.png" alt="card back" class="card-back">
+
+  <!-- Overlayed text on front card -->
+  <p id="card-number-display" class="card-number">0000 0000 0000 0000</p>
+  <p id="card-name-display" class="card-name">JANE APPLESEED</p>
+  <p id="card-expiry-display" class="card-expiry">00/00</p>
+
+  <!-- Overlayed text on back card -->
+  <p id="card-cvc-display" class="card-cvc">000</p>
+</div>
+
+</body>
+</html>
